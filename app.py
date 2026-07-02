@@ -219,17 +219,35 @@ if g:
                 v["source"] = f"OpenCritic ({oc_count} reviews)"
 
     scored = [v for v in versions if v.get("score") is not None]
-    rec    = auto_recommendation(versions)
-
-    if "Absolutely" in rec: badge_cls, icon = "badge-green-bright", "✓"
-    elif "Worth" in rec:    badge_cls, icon = "badge-green",        "✓"
-    elif "Wait" in rec:     badge_cls, icon = "badge-orange",       "⚠"
-    elif "Skip" in rec:     badge_cls, icon = "badge-red",          "✕"
-    else:                   badge_cls, icon = "badge-gray",         "?"
 
     st.markdown('<div class="result-card">', unsafe_allow_html=True)
     st.markdown(f'<div class="game-title">{html.escape(g["title"])}</div>', unsafe_allow_html=True)
-    st.markdown(f'<div class="badge {badge_cls}">{icon} {html.escape(rec)}</div>', unsafe_allow_html=True)
+
+    # ── Badges: best version / avoid / worth it ────────────────────────────────
+    if len(scored) >= 2:
+        best  = max(scored, key=lambda v: v["score"])
+        worst = min(scored, key=lambda v: v["score"])
+        spread = best["score"] - worst["score"]
+        badge_html = (
+            f'<span class="badge badge-green-bright">✓ Best Version: '
+            f'{html.escape(best["platform"])} ({best["score"]})</span>'
+        )
+        if spread > 10:
+            badge_html += (
+                f' <span class="badge badge-red">✕ Avoid: '
+                f'{html.escape(worst["platform"])} ({worst["score"]})</span>'
+            )
+        else:
+            badge_html = '<span class="badge badge-green">✓ Worth It</span>'
+    elif scored:
+        badge_html = (
+            f'<span class="badge badge-green-bright">✓ Best Version: '
+            f'{html.escape(scored[0]["platform"])} ({scored[0]["score"]})</span>'
+        )
+    else:
+        badge_html = '<span class="badge badge-gray">? No Score Data</span>'
+
+    st.markdown(f'<div style="margin-bottom:1.4rem">{badge_html}</div>', unsafe_allow_html=True)
 
     # ── Line graph: year vs score ──────────────────────────────────────────────
     if scored:
