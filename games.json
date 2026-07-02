@@ -1,0 +1,559 @@
+[
+  {
+    "title": "Chrono Trigger",
+    "summary": "One of the most ported JRPGs ever made. The DS version added new content and is widely considered the best handheld version. The 2018 Steam port launched with a despised visual filter that was later patched, but the reputation damage stuck.",
+    "versions": [
+      { "platform": "Super Nintendo", "year": 1995, "score": null, "source": "No score available" },
+      { "platform": "PlayStation",    "year": 1999, "score": 85,   "source": "Metacritic" },
+      { "platform": "Nintendo DS",    "year": 2008, "score": 90,   "source": "Metacritic" },
+      { "platform": "iOS",            "year": 2011, "score": 74,   "source": "Metacritic" },
+      { "platform": "PC (Steam)",     "year": 2018, "score": 70,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Final Fantasy VI",
+    "summary": "The SNES original is considered a masterpiece. The GBA port added new content but suffered from washed-out color and music. The 2022 Pixel Remaster restored the original feel with remastered audio and improved translation.",
+    "versions": [
+      { "platform": "Super Nintendo",      "year": 1994, "score": null, "source": "No score available" },
+      { "platform": "PlayStation",         "year": 1999, "score": null, "source": "No score available" },
+      { "platform": "Game Boy Advance",    "year": 2006, "score": 89,   "source": "Metacritic" },
+      { "platform": "PC / Pixel Remaster", "year": 2022, "score": 88,   "source": "Metacritic" },
+      { "platform": "Nintendo Switch",     "year": 2023, "score": 87,   "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Final Fantasy VII",
+    "summary": "The PlayStation original set the standard for cinematic RPGs. Each subsequent port has been received differently — PC versions had varying quality, and the Nintendo Switch release was praised for its portability.",
+    "versions": [
+      { "platform": "PlayStation",     "year": 1997, "score": 92,   "source": "Metacritic" },
+      { "platform": "PC",              "year": 1998, "score": null, "source": "No score available" },
+      { "platform": "iOS",             "year": 2015, "score": 72,   "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2019, "score": 83,   "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2019, "score": 82,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Final Fantasy VII Remake",
+    "summary": "A full reimagining of Midgar that expands what was one disc into a complete standalone game. Praised for visuals and combat; divisive for story changes. The Intergrade upgrade added PS5 performance improvements.",
+    "versions": [
+      { "platform": "PlayStation 4", "year": 2020, "score": 87, "source": "Metacritic" },
+      { "platform": "PlayStation 5", "year": 2021, "score": 89, "source": "OpenCritic" },
+      { "platform": "PC (Steam)",    "year": 2021, "score": 87, "source": "OpenCritic" },
+      { "platform": "Xbox Series X", "year": 2024, "score": 88, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Final Fantasy VIII Remastered",
+    "summary": "The original was divisive due to its junction system. The 2019 remaster added boosters but used upscaled character models that clash with the original pre-rendered backgrounds, which were not updated.",
+    "versions": [
+      { "platform": "PlayStation",     "year": 1999, "score": 90,   "source": "Metacritic" },
+      { "platform": "PC",              "year": 2000, "score": 80,   "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2019, "score": 80,   "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2019, "score": 79,   "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2019, "score": 79,   "source": "Metacritic" },
+      { "platform": "PC (Steam)",      "year": 2019, "score": 77,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Final Fantasy IX",
+    "summary": "A love letter to classic Final Fantasy that was largely skipped on PC due to poor ports. Later console releases on Switch and modern platforms are considered the best way to play.",
+    "versions": [
+      { "platform": "PlayStation",     "year": 2000, "score": 94,   "source": "Metacritic" },
+      { "platform": "PC (Steam)",      "year": 2016, "score": 77,   "source": "Metacritic" },
+      { "platform": "iOS",             "year": 2016, "score": null, "source": "No score available" },
+      { "platform": "Nintendo Switch", "year": 2019, "score": 81,   "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2019, "score": 82,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Final Fantasy X HD Remaster",
+    "summary": "The PS2 original is regarded as a high point of the series. The HD Remaster brought it to modern platforms cleanly, with the PC version receiving minor criticism for audio inconsistencies.",
+    "versions": [
+      { "platform": "PlayStation 2",   "year": 2001, "score": 92,   "source": "Metacritic" },
+      { "platform": "PlayStation 3",   "year": 2014, "score": 86,   "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2015, "score": 85,   "source": "Metacritic" },
+      { "platform": "PC (Steam)",      "year": 2016, "score": 78,   "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2019, "score": 82,   "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2019, "score": 81,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Final Fantasy XII: The Zodiac Age",
+    "summary": "The original was polarizing for its MMO-like gameplay. The Zodiac Age remaster added the Zodiac Job System previously only available in Japan, dramatically improving character customization.",
+    "versions": [
+      { "platform": "PlayStation 2",   "year": 2006, "score": 87,   "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2017, "score": 86,   "source": "Metacritic" },
+      { "platform": "PC (Steam)",      "year": 2018, "score": 81,   "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2019, "score": 82,   "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2019, "score": 82,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Shadow of the Colossus",
+    "summary": "An artistic benchmark on PS2 that has been faithfully rebuilt twice. The 2018 PS4 remake by Bluepoint is widely considered the definitive version and a model for how remakes should be handled.",
+    "versions": [
+      { "platform": "PlayStation 2", "year": 2005, "score": 91, "source": "Metacritic" },
+      { "platform": "PlayStation 3", "year": 2011, "score": 89, "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2018, "score": 91, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Resident Evil (1996)",
+    "summary": "The game that defined survival horror. The 2002 GameCube REmake is considered one of the greatest remakes ever made. HD versions brought it to modern platforms cleanly.",
+    "versions": [
+      { "platform": "PlayStation",       "year": 1996, "score": null, "source": "No score available" },
+      { "platform": "GameCube (REmake)", "year": 2002, "score": 91,   "source": "Metacritic" },
+      { "platform": "Wii",               "year": 2008, "score": 87,   "source": "Metacritic" },
+      { "platform": "PlayStation 4",     "year": 2015, "score": 85,   "source": "Metacritic" },
+      { "platform": "Xbox One",          "year": 2015, "score": 84,   "source": "Metacritic" },
+      { "platform": "PC",                "year": 2015, "score": 87,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Resident Evil 2",
+    "summary": "The 1998 original set the template for survival horror sequels. The 2019 remake rebuilt it from the ground up with modern over-the-shoulder gameplay and is widely praised as the gold standard for remakes.",
+    "versions": [
+      { "platform": "PlayStation",   "year": 1998, "score": 96,   "source": "Metacritic" },
+      { "platform": "Nintendo 64",   "year": 1999, "score": 90,   "source": "Metacritic" },
+      { "platform": "PC",            "year": 2000, "score": 83,   "source": "Metacritic" },
+      { "platform": "GameCube",      "year": 2003, "score": 89,   "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2019, "score": 91,   "source": "Metacritic" },
+      { "platform": "Xbox One",      "year": 2019, "score": 91,   "source": "Metacritic" },
+      { "platform": "PC (Steam)",    "year": 2019, "score": 93,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Resident Evil 3",
+    "summary": "The 1999 original was praised but considered shorter than RE2. The 2020 remake looks excellent but cut significant content from the original, drawing criticism from series veterans.",
+    "versions": [
+      { "platform": "PlayStation",   "year": 1999, "score": 85,   "source": "Metacritic" },
+      { "platform": "PC",            "year": 1999, "score": null, "source": "No score available" },
+      { "platform": "Dreamcast",     "year": 2000, "score": 83,   "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2020, "score": 79,   "source": "Metacritic" },
+      { "platform": "Xbox One",      "year": 2020, "score": 78,   "source": "Metacritic" },
+      { "platform": "PC (Steam)",    "year": 2020, "score": 80,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Resident Evil 4",
+    "summary": "The GameCube original revolutionized third-person action. Ports varied wildly in quality — the 2007 PC port was notoriously poor. The 2023 remake matched the original's critical acclaim.",
+    "versions": [
+      { "platform": "GameCube",      "year": 2005, "score": 96,   "source": "Metacritic" },
+      { "platform": "PlayStation 2", "year": 2005, "score": 87,   "source": "Metacritic" },
+      { "platform": "Wii",           "year": 2007, "score": 91,   "source": "Metacritic" },
+      { "platform": "PC",            "year": 2007, "score": 85,   "source": "Metacritic" },
+      { "platform": "iOS",           "year": 2009, "score": 88,   "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2016, "score": 83,   "source": "Metacritic" },
+      { "platform": "PlayStation 5", "year": 2023, "score": 93,   "source": "OpenCritic" },
+      { "platform": "PC (Steam)",    "year": 2023, "score": 93,   "source": "OpenCritic" },
+      { "platform": "Xbox Series X", "year": 2023, "score": 93,   "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Metal Gear Solid",
+    "summary": "A PS1 landmark in cinematic storytelling. The PC port was functional but stripped some presentation. The GameCube Twin Snakes remake added controversial MGS2-style mechanics that divided fans.",
+    "versions": [
+      { "platform": "PlayStation",            "year": 1998, "score": 94, "source": "Metacritic" },
+      { "platform": "PC",                     "year": 2000, "score": 79, "source": "Metacritic" },
+      { "platform": "GameCube (Twin Snakes)", "year": 2004, "score": 85, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Metal Gear Solid 2: Sons of Liberty",
+    "summary": "A technical marvel on PS2 that was deeply divisive for its story. The Xbox and PC ports were solid. The HD Collection brought it to PS3 and Xbox 360.",
+    "versions": [
+      { "platform": "PlayStation 2", "year": 2001, "score": 96, "source": "Metacritic" },
+      { "platform": "Xbox",          "year": 2002, "score": 89, "source": "Metacritic" },
+      { "platform": "PC",            "year": 2003, "score": 87, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Metal Gear Solid 3: Snake Eater",
+    "summary": "Widely regarded as the best entry in the series. The 3DS version added gyroscope aiming. A full remake, Delta, is currently in development.",
+    "versions": [
+      { "platform": "PlayStation 2", "year": 2004, "score": 91, "source": "Metacritic" },
+      { "platform": "Nintendo 3DS",  "year": 2012, "score": 87, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "summary": "Widely considered one of the greatest games ever made. The 3DS remake enhanced the visuals and added touch-screen controls while preserving everything that made the original essential.",
+    "versions": [
+      { "platform": "Nintendo 64",  "year": 1998, "score": 99, "source": "Metacritic" },
+      { "platform": "Nintendo 3DS", "year": 2011, "score": 94, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "The Legend of Zelda: Majora's Mask",
+    "summary": "A darker, more experimental Zelda that has grown in reputation over time. The 3DS remake changed some mechanics that divided the fanbase, though visuals and quality-of-life improvements were praised.",
+    "versions": [
+      { "platform": "Nintendo 64",  "year": 2000, "score": 95, "source": "Metacritic" },
+      { "platform": "Nintendo 3DS", "year": 2015, "score": 90, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "The Legend of Zelda: The Wind Waker",
+    "summary": "Initially divisive for its cel-shaded art, it became beloved. The HD Wii U version added improved lighting and quality-of-life fixes that addressed the original's longest-criticized pacing issues.",
+    "versions": [
+      { "platform": "GameCube", "year": 2002, "score": 96, "source": "Metacritic" },
+      { "platform": "Wii U",    "year": 2013, "score": 90, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "The Legend of Zelda: Twilight Princess",
+    "summary": "A grander, more serious Zelda that launched on both GameCube and Wii. The Wii U HD version cleaned up the visuals but did not dramatically overhaul the experience.",
+    "versions": [
+      { "platform": "GameCube", "year": 2006, "score": 90, "source": "Metacritic" },
+      { "platform": "Wii",     "year": 2006, "score": 95, "source": "Metacritic" },
+      { "platform": "Wii U",   "year": 2016, "score": 86, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "The Legend of Zelda: Link's Awakening",
+    "summary": "A beloved Game Boy classic with a dreamlike tone. The 2019 Switch remake used a charming diorama art style and is considered a faithful and beautiful reimagining.",
+    "versions": [
+      { "platform": "Game Boy",            "year": 1993, "score": null, "source": "No score available" },
+      { "platform": "Game Boy Color (DX)", "year": 1998, "score": null, "source": "No score available" },
+      { "platform": "Nintendo Switch",     "year": 2019, "score": 87,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Paper Mario: The Thousand-Year Door",
+    "summary": "Long considered the best Paper Mario game. The 2024 Switch remake preserved the gameplay faithfully while giving it a polished new visual treatment.",
+    "versions": [
+      { "platform": "GameCube",        "year": 2004, "score": 87, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2024, "score": 87, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Super Mario RPG",
+    "summary": "A SNES cult classic that never received a proper sequel. The 2023 Switch remake is a faithful reimagining that adds new content while preserving the original's charm.",
+    "versions": [
+      { "platform": "Super Nintendo",  "year": 1996, "score": null, "source": "No score available" },
+      { "platform": "Nintendo Switch", "year": 2023, "score": 85,   "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Metroid Prime",
+    "summary": "One of the greatest games ever made. The 2023 Switch Remaster by Nintendo is a stunning visual overhaul that adds dual-stick controls and is considered the definitive version.",
+    "versions": [
+      { "platform": "GameCube",        "year": 2002, "score": 97, "source": "Metacritic" },
+      { "platform": "Wii",             "year": 2009, "score": 97, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2023, "score": 94, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Dark Souls",
+    "summary": "The game that defined a genre. The original PC port was infamous for poor performance, requiring fan mods to fix. The 2018 Remaster improved stability across all platforms.",
+    "versions": [
+      { "platform": "PlayStation 3",   "year": 2011, "score": 89, "source": "Metacritic" },
+      { "platform": "Xbox 360",        "year": 2011, "score": 89, "source": "Metacritic" },
+      { "platform": "PC",              "year": 2012, "score": 85, "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2018, "score": 84, "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2018, "score": 85, "source": "Metacritic" },
+      { "platform": "PC (Remastered)", "year": 2018, "score": 85, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2018, "score": 80, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Demon's Souls",
+    "summary": "The PS3 original launched the modern soulslike genre. The 2020 PS5 remake by Bluepoint is a showcase-quality visual rebuild praised as the definitive version.",
+    "versions": [
+      { "platform": "PlayStation 3", "year": 2009, "score": 89, "source": "Metacritic" },
+      { "platform": "PlayStation 5", "year": 2020, "score": 92, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Halo: The Master Chief Collection",
+    "summary": "A collection of all four Halo campaigns. The Xbox One launch was infamously broken — matchmaking failed for most players. Post-patch and on PC it became one of the best values in gaming.",
+    "versions": [
+      { "platform": "Xbox One", "year": 2014, "score": 85, "source": "Metacritic" },
+      { "platform": "PC",       "year": 2020, "score": 87, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "The Last of Us Part I",
+    "summary": "The PS3 original is one of the highest-rated games ever. The PS5 remake is visually stunning but was controversial for its price. The PC port launched with severe technical issues.",
+    "versions": [
+      { "platform": "PlayStation 3", "year": 2013, "score": 95, "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2014, "score": 95, "source": "Metacritic" },
+      { "platform": "PlayStation 5", "year": 2022, "score": 88, "source": "Metacritic" },
+      { "platform": "PC",            "year": 2023, "score": 75, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Mass Effect Legendary Edition",
+    "summary": "A remaster of all three original Mass Effect games. The first game's gunplay was significantly improved. Considered the definitive way to experience the trilogy.",
+    "versions": [
+      { "platform": "Xbox 360",      "year": 2007, "score": 91, "source": "Metacritic" },
+      { "platform": "PlayStation 3", "year": 2008, "score": 89, "source": "Metacritic" },
+      { "platform": "PC",            "year": 2021, "score": 90, "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2021, "score": 89, "source": "Metacritic" },
+      { "platform": "Xbox One",      "year": 2021, "score": 88, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Persona 3",
+    "summary": "The original introduced the Social Link system. FES added content. Portable added a female protagonist. The 2024 Reload remake is the most complete version with full direct party control.",
+    "versions": [
+      { "platform": "PlayStation 2 (FES)", "year": 2007, "score": 88, "source": "Metacritic" },
+      { "platform": "PSP (Portable)",      "year": 2010, "score": 89, "source": "Metacritic" },
+      { "platform": "PC (Reload)",         "year": 2024, "score": 89, "source": "OpenCritic" },
+      { "platform": "PlayStation 5",       "year": 2024, "score": 88, "source": "OpenCritic" },
+      { "platform": "Xbox Series X",       "year": 2024, "score": 87, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Persona 4 Golden",
+    "summary": "The Vita version added new story content that improved on the PS2 base game significantly. The PC port was the first time Western audiences could play Golden and was well-received.",
+    "versions": [
+      { "platform": "PlayStation 2",    "year": 2008, "score": 90, "source": "Metacritic" },
+      { "platform": "PlayStation Vita", "year": 2012, "score": 93, "source": "Metacritic" },
+      { "platform": "PC",               "year": 2020, "score": 91, "source": "Metacritic" },
+      { "platform": "PlayStation 4",    "year": 2023, "score": 88, "source": "OpenCritic" },
+      { "platform": "Nintendo Switch",  "year": 2023, "score": 88, "source": "OpenCritic" },
+      { "platform": "Xbox One",         "year": 2023, "score": 87, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Tony Hawk's Pro Skater 1+2",
+    "summary": "A ground-up rebuild of the two most beloved entries in the series. Near-universal praise across platforms. The Switch version was the weakest but still well-received.",
+    "versions": [
+      { "platform": "PlayStation",     "year": 1999, "score": 98, "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2020, "score": 90, "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2020, "score": 90, "source": "Metacritic" },
+      { "platform": "PC",              "year": 2020, "score": 90, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2021, "score": 84, "source": "Metacritic" },
+      { "platform": "PlayStation 5",   "year": 2021, "score": 88, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "GTA: The Trilogy – Definitive Edition",
+    "summary": "One of the most disastrous re-releases in gaming history. Broken character models, missing music, crashes, and removed features made this a textbook example of how not to remaster a classic.",
+    "versions": [
+      { "platform": "PlayStation 2",   "year": 2001, "score": 97, "source": "Metacritic" },
+      { "platform": "PlayStation 5",   "year": 2021, "score": 55, "source": "Metacritic" },
+      { "platform": "Xbox Series X",   "year": 2021, "score": 57, "source": "Metacritic" },
+      { "platform": "PC",              "year": 2021, "score": 52, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2021, "score": 40, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Crash Bandicoot N. Sane Trilogy",
+    "summary": "A visually impressive rebuild of the first three Crash games. Controversial hitbox changes made some levels harder than players remembered, but was overall well-received.",
+    "versions": [
+      { "platform": "PlayStation",     "year": 1996, "score": null, "source": "No score available" },
+      { "platform": "PlayStation 4",   "year": 2017, "score": 80,   "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2018, "score": 82,   "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2018, "score": 79,   "source": "Metacritic" },
+      { "platform": "PC",              "year": 2018, "score": 81,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Spyro Reignited Trilogy",
+    "summary": "A charming visual rebuild of all three original PS1 Spyro games. Faithful to the originals in feel while dramatically improving the graphics. The Switch version launched later with a required download.",
+    "versions": [
+      { "platform": "PlayStation",     "year": 1998, "score": null, "source": "No score available" },
+      { "platform": "PlayStation 4",   "year": 2018, "score": 82,   "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2018, "score": 82,   "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2019, "score": 78,   "source": "Metacritic" },
+      { "platform": "PC",              "year": 2019, "score": 83,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Diablo II: Resurrected",
+    "summary": "The original is one of the most acclaimed PC games ever made. Resurrected added modern visuals with a toggle back to classic graphics. Server stability issues plagued the launch.",
+    "versions": [
+      { "platform": "PC",               "year": 2000, "score": 96, "source": "Metacritic" },
+      { "platform": "PC (Resurrected)", "year": 2021, "score": 79, "source": "Metacritic" },
+      { "platform": "PlayStation 4",    "year": 2021, "score": 79, "source": "Metacritic" },
+      { "platform": "Xbox One",         "year": 2021, "score": 80, "source": "Metacritic" },
+      { "platform": "Nintendo Switch",  "year": 2021, "score": 78, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Age of Empires II",
+    "summary": "One of the greatest RTS games ever made. The Definitive Edition is a model remaster — improved visuals, new civilizations, better pathfinding, and ongoing developer support.",
+    "versions": [
+      { "platform": "PC",                      "year": 1999, "score": 92, "source": "Metacritic" },
+      { "platform": "PC (HD Edition)",         "year": 2013, "score": 78, "source": "Metacritic" },
+      { "platform": "PC (Definitive Edition)", "year": 2019, "score": 90, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Warcraft III: Reforged",
+    "summary": "The original is one of the greatest RTS games ever. Reforged failed to deliver promised features, stripped custom map ownership from players, and is regarded as one of the worst remasters in modern gaming.",
+    "versions": [
+      { "platform": "PC",            "year": 2002, "score": 92, "source": "Metacritic" },
+      { "platform": "PC (Reforged)", "year": 2020, "score": 59, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "BioShock",
+    "summary": "One of the most acclaimed shooters ever made. Each port has been largely faithful. The Remastered version had initial framerate issues on PC that were eventually patched.",
+    "versions": [
+      { "platform": "PC",              "year": 2007, "score": 96, "source": "Metacritic" },
+      { "platform": "Xbox 360",        "year": 2007, "score": 96, "source": "Metacritic" },
+      { "platform": "PlayStation 3",   "year": 2008, "score": 94, "source": "Metacritic" },
+      { "platform": "iOS",             "year": 2014, "score": 83, "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2017, "score": 94, "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2017, "score": 90, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2020, "score": 87, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Baldur's Gate: Enhanced Edition",
+    "summary": "A foundational Western RPG. The Enhanced Edition added new companions and content. Console ports arrived much later and introduced some UI friction despite solid underlying gameplay.",
+    "versions": [
+      { "platform": "PC",              "year": 1998, "score": 91, "source": "Metacritic" },
+      { "platform": "PC (Enhanced)",   "year": 2012, "score": 80, "source": "Metacritic" },
+      { "platform": "iPad",            "year": 2012, "score": 90, "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2019, "score": 78, "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2019, "score": 77, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2019, "score": 75, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "NieR / NieR Replicant",
+    "summary": "The 2010 original was poorly received in the West. The 2021 remaster dramatically improved it with rebuilt combat, a new soundtrack arrangement, and additional story content.",
+    "versions": [
+      { "platform": "PlayStation 3", "year": 2010, "score": 68, "source": "Metacritic" },
+      { "platform": "Xbox 360",      "year": 2010, "score": 69, "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2021, "score": 80, "source": "Metacritic" },
+      { "platform": "Xbox One",      "year": 2021, "score": 81, "source": "Metacritic" },
+      { "platform": "PC",            "year": 2021, "score": 83, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "ICO",
+    "summary": "A PS2 cult classic about atmosphere and companionship. The HD remaster on PS3 (released with Shadow of the Colossus) was faithful and well-received.",
+    "versions": [
+      { "platform": "PlayStation 2", "year": 2001, "score": 90, "source": "Metacritic" },
+      { "platform": "PlayStation 3", "year": 2011, "score": 90, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Kingdom Hearts HD 1.5 ReMIX",
+    "summary": "The original PS2 game was a beloved crossover. The HD collection brought it to PS3 with improved visuals. PC versions via Epic Games Store launched with some technical issues.",
+    "versions": [
+      { "platform": "PlayStation 2", "year": 2002, "score": 85, "source": "Metacritic" },
+      { "platform": "PlayStation 3", "year": 2013, "score": 83, "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2017, "score": 82, "source": "Metacritic" },
+      { "platform": "PC",            "year": 2021, "score": 81, "source": "Metacritic" },
+      { "platform": "Xbox One",      "year": 2021, "score": 82, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Yakuza Kiwami",
+    "summary": "A remake of the original Yakuza using the Yakuza 0 engine. Praised for improving the original's gameplay, though some felt the Majima Everywhere system overstayed its welcome.",
+    "versions": [
+      { "platform": "PlayStation 4", "year": 2017, "score": 77, "source": "Metacritic" },
+      { "platform": "PC",            "year": 2019, "score": 79, "source": "Metacritic" },
+      { "platform": "Xbox One",      "year": 2020, "score": 81, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Yakuza Kiwami 2",
+    "summary": "A remake of Yakuza 2 using the Dragon Engine from Yakuza 6. A significant visual and mechanical leap over the original and the first Kiwami.",
+    "versions": [
+      { "platform": "PlayStation 4", "year": 2018, "score": 80, "source": "Metacritic" },
+      { "platform": "PC",            "year": 2019, "score": 82, "source": "Metacritic" },
+      { "platform": "Xbox One",      "year": 2020, "score": 82, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Alan Wake",
+    "summary": "A cinematic thriller that found a larger audience on PC. The 2021 remaster updated visuals. The game was delisted and re-listed due to music licensing, complicating its availability.",
+    "versions": [
+      { "platform": "Xbox 360",        "year": 2010, "score": 83, "source": "Metacritic" },
+      { "platform": "PC",              "year": 2012, "score": 79, "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2021, "score": 79, "source": "OpenCritic" },
+      { "platform": "Xbox Series X",   "year": 2021, "score": 82, "source": "OpenCritic" },
+      { "platform": "PC (Remastered)", "year": 2021, "score": 80, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Gears of War",
+    "summary": "The Xbox 360 original defined a generation of cover shooters. The Ultimate Edition rebuilt it visually and added previously PC-exclusive campaign chapters to console for the first time.",
+    "versions": [
+      { "platform": "Xbox 360", "year": 2006, "score": 94, "source": "Metacritic" },
+      { "platform": "PC",       "year": 2007, "score": 93, "source": "Metacritic" },
+      { "platform": "Xbox One", "year": 2015, "score": 84, "source": "Metacritic" },
+      { "platform": "PC",       "year": 2016, "score": 73, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Mafia: Definitive Edition",
+    "summary": "A ground-up remake of the 2002 cult classic. Improved everything from visuals to the story script and mission design. Considered a successful reimagining.",
+    "versions": [
+      { "platform": "PC",            "year": 2002, "score": 86, "source": "Metacritic" },
+      { "platform": "PlayStation 4", "year": 2020, "score": 77, "source": "Metacritic" },
+      { "platform": "Xbox One",      "year": 2020, "score": 78, "source": "Metacritic" },
+      { "platform": "PC (Remake)",   "year": 2020, "score": 80, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "Quake",
+    "summary": "A PC classic that pioneered 3D first-person shooters. The 2021 remaster added new episodes by respected community creators and is considered one of the best handled re-releases in gaming history.",
+    "versions": [
+      { "platform": "PC",              "year": 1996, "score": 94, "source": "Metacritic" },
+      { "platform": "PC (Remastered)", "year": 2021, "score": 89, "source": "OpenCritic" },
+      { "platform": "PlayStation 4",   "year": 2021, "score": 86, "source": "OpenCritic" },
+      { "platform": "Xbox One",        "year": 2021, "score": 87, "source": "OpenCritic" },
+      { "platform": "Nintendo Switch", "year": 2021, "score": 85, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Silent Hill 2",
+    "summary": "One of the greatest horror games ever made. The HD Collection on PS3/Xbox 360 was widely criticized for using unfinished source code. The 2024 remake by Bloober Team was well-received.",
+    "versions": [
+      { "platform": "PlayStation 2",  "year": 2001, "score": 89, "source": "Metacritic" },
+      { "platform": "Xbox",           "year": 2002, "score": 85, "source": "Metacritic" },
+      { "platform": "PC",             "year": 2002, "score": 86, "source": "Metacritic" },
+      { "platform": "PlayStation 3",  "year": 2012, "score": 62, "source": "Metacritic" },
+      { "platform": "Xbox 360",       "year": 2012, "score": 68, "source": "Metacritic" },
+      { "platform": "PlayStation 5",  "year": 2024, "score": 87, "source": "OpenCritic" },
+      { "platform": "PC",             "year": 2024, "score": 86, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Donkey Kong Country Returns",
+    "summary": "A beloved Wii platformer that was ported to 3DS with extra worlds. The 2025 Switch HD version brings the complete package to modern hardware.",
+    "versions": [
+      { "platform": "Wii",             "year": 2010, "score": 87, "source": "Metacritic" },
+      { "platform": "Nintendo 3DS",    "year": 2013, "score": 78, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2025, "score": 82, "source": "OpenCritic" }
+    ]
+  },
+  {
+    "title": "Fable Anniversary",
+    "summary": "The original Xbox Fable was charming but limited. The Anniversary remaster improved visuals inconsistently and shipped with performance issues and long load times that frustrated fans.",
+    "versions": [
+      { "platform": "Xbox",             "year": 2004, "score": 85, "source": "Metacritic" },
+      { "platform": "PC",               "year": 2004, "score": 80, "source": "Metacritic" },
+      { "platform": "Xbox One",         "year": 2014, "score": 74, "source": "Metacritic" },
+      { "platform": "PC (Anniversary)", "year": 2014, "score": 72, "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "MediEvil",
+    "summary": "A quirky PS1 action-adventure that was remade for PS4 in 2019. The remake captured the original's gothic humor but did not modernize the gameplay, which felt dated to many reviewers.",
+    "versions": [
+      { "platform": "PlayStation",   "year": 1998, "score": null, "source": "No score available" },
+      { "platform": "PlayStation 4", "year": 2019, "score": 69,   "source": "Metacritic" }
+    ]
+  },
+  {
+    "title": "SpongeBob SquarePants: Battle for Bikini Bottom",
+    "summary": "A beloved PS2/GameCube platformer that was rebuilt for modern platforms in 2020. The remaster faithfully recreated the original while improving visuals.",
+    "versions": [
+      { "platform": "PlayStation 2",   "year": 2003, "score": 73, "source": "Metacritic" },
+      { "platform": "GameCube",        "year": 2003, "score": 73, "source": "Metacritic" },
+      { "platform": "Xbox",            "year": 2003, "score": 72, "source": "Metacritic" },
+      { "platform": "PlayStation 4",   "year": 2020, "score": 71, "source": "Metacritic" },
+      { "platform": "Xbox One",        "year": 2020, "score": 72, "source": "Metacritic" },
+      { "platform": "Nintendo Switch", "year": 2020, "score": 70, "source": "Metacritic" },
+      { "platform": "PC",              "year": 2020, "score": 73, "source": "Metacritic" }
+    ]
+  }
+]
